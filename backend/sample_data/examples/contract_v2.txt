@@ -1,0 +1,17 @@
+PAYER-PROVIDER CONTRACT (EXCERPT)
+Title: Summit Health Plan - Provider Reimbursement Schedule
+Contract ID: SHP-CTR-114    Version: 2.0    Effective: 2024-01-01
+
+1. Reimbursement
+For screening colonoscopy (CPT 45378), the Plan shall reimburse the Provider at no
+less than $850.00 per procedure.
+
+2. Timely Filing
+Claims must be submitted within 60 days of the date of service to be eligible for
+payment.
+
+3. Compliance
+Claims paid below the contracted rate, or submitted after the timely filing limit,
+represent a contract discrepancy.
+
+Note: The timely filing limit was shortened from 90 to 60 days.

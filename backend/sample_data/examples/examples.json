@@ -1,0 +1,54 @@
+{
+  "examples": [
+    {
+      "id": "colonoscopy",
+      "content_type": "coverage_policy",
+      "has_scan": true,
+      "title": "Screening Colonoscopy (Colorectal Cancer)",
+      "description": "Average-risk members 50+ every 10 years; high-risk every 2 years. Updated version lowers the start age to 45.",
+      "v1_text": "MEDICAL COVERAGE POLICY\nTitle: Screening Colonoscopy for Colorectal Cancer\nPolicy ID: CP-GI-014    Version: 1.0    Effective: 2018-01-01\n\n1. Description\nColorectal cancer screening via colonoscopy is a preventive service intended to\ndetect colorectal cancer and precancerous polyps in asymptomatic members.\n\n2. Covered Procedure Codes\nThis policy applies to screening colonoscopy billed under CPT 45378 and HCPCS G0121.\n\n3. Coverage Criteria\n3.1 Average-risk members\nA screening colonoscopy is covered for average-risk members who are 50 years of age\nand older, once every 120 months (10 years).\n\n3.2 High-risk members\nFor members at high risk of colorectal cancer, a screening colonoscopy is covered\nonce every 24 months.\n\n4. Limitations\nA screening colonoscopy is not covered if a screening colonoscopy was already\nperformed within the applicable interval described above.\n",
+      "v2_text": "MEDICAL COVERAGE POLICY\nTitle: Screening Colonoscopy for Colorectal Cancer\nPolicy ID: CP-GI-014    Version: 2.0    Effective: 2022-01-01\n\n1. Description\nColorectal cancer screening via colonoscopy is a preventive service intended to\ndetect colorectal cancer and precancerous polyps in asymptomatic members.\n\n2. Covered Procedure Codes\nThis policy applies to screening colonoscopy billed under CPT 45378 and HCPCS G0121.\n\n3. Coverage Criteria\n3.1 Average-risk members\nA screening colonoscopy is covered for average-risk members who are 45 years of age\nand older, once every 120 months (10 years).\n\n3.2 High-risk members\nFor members at high risk of colorectal cancer, a screening colonoscopy is covered\nonce every 24 months.\n\n4. Limitations\nA screening colonoscopy is not covered if a screening colonoscopy was already\nperformed within the applicable interval described above.\n\nNote: Per the 2021 USPSTF recommendation, the average-risk start age was lowered from 50 to 45.\n",
+      "category": "Coverage policy"
+    },
+    {
+      "id": "mammography",
+      "content_type": "coverage_policy",
+      "has_scan": false,
+      "title": "Screening Mammography (Breast Cancer)",
+      "description": "Eligible members 40+ every 2 years. Updated version allows yearly screening.",
+      "v1_text": "MEDICAL COVERAGE POLICY\nTitle: Screening Mammography for Breast Cancer\nPolicy ID: CP-RAD-031    Version: 1.0    Effective: 2018-01-01\n\n1. Description\nScreening mammography is a preventive imaging service to detect breast cancer in\nasymptomatic eligible members.\n\n2. Covered Procedure Codes\nThis policy applies to screening mammography billed under CPT 77067.\n\n3. Coverage Criteria\nA screening mammogram is covered for eligible members who are 40 years of age and\nolder, once every 24 months.\n\n4. Limitations\nA screening mammogram is not covered more often than the interval described above.\n",
+      "v2_text": "MEDICAL COVERAGE POLICY\nTitle: Screening Mammography for Breast Cancer\nPolicy ID: CP-RAD-031    Version: 2.0    Effective: 2023-01-01\n\n1. Description\nScreening mammography is a preventive imaging service to detect breast cancer in\nasymptomatic eligible members.\n\n2. Covered Procedure Codes\nThis policy applies to screening mammography billed under CPT 77067.\n\n3. Coverage Criteria\nA screening mammogram is covered for eligible members who are 40 years of age and\nolder, once every 12 months.\n\n4. Limitations\nA screening mammogram is not covered more often than the interval described above.\n\nNote: Screening frequency was increased to once every 12 months.\n",
+      "category": "Coverage policy"
+    },
+    {
+      "id": "coding",
+      "content_type": "coding_policy",
+      "has_scan": false,
+      "title": "Units-of-Service Limits (Coding Edit)",
+      "description": "Per-day unit caps for procedure codes. Updated version raises the office-visit cap.",
+      "v1_text": "MEDICAL CODING POLICY\nTitle: Units of Service Limits (Medically Unlikely Edits)\nPolicy ID: CP-CODE-007    Version: 1.0    Effective: 2020-01-01\n\n1. Purpose\nThis policy defines the maximum units of service allowed per member per day for\nselected procedure codes.\n\n2. Unit Limits\n2.1 CPT 20610 (arthrocentesis, major joint) is limited to 2 units per member per day.\n2.2 CPT 99213 (established patient office visit) is limited to 1 unit per member per day.\n\n3. Adjudication\nClaims billed with units exceeding the limit for the code are denied for the units in excess.\n",
+      "v2_text": "MEDICAL CODING POLICY\nTitle: Units of Service Limits (Medically Unlikely Edits)\nPolicy ID: CP-CODE-007    Version: 2.0    Effective: 2023-01-01\n\n1. Purpose\nThis policy defines the maximum units of service allowed per member per day for\nselected procedure codes.\n\n2. Unit Limits\n2.1 CPT 20610 (arthrocentesis, major joint) is limited to 2 units per member per day.\n2.2 CPT 99213 (established patient office visit) is limited to 2 units per member per day.\n\n3. Adjudication\nClaims billed with units exceeding the limit for the code are denied for the units in excess.\n\nNote: The per-day unit limit for CPT 99213 was increased from 1 to 2.\n",
+      "category": "Coding policy"
+    },
+    {
+      "id": "guideline",
+      "content_type": "clinical_guideline",
+      "has_scan": false,
+      "title": "Diabetic Retinal Eye Exam (Guideline)",
+      "description": "Members with diabetes should be screened yearly. Updated version extends the interval to 2 years.",
+      "v1_text": "CLINICAL PRACTICE GUIDELINE\nTitle: Diabetic Retinal Eye Examination\nPolicy ID: CP-GL-031    Version: 1.0    Effective: 2019-01-01\n\n1. Recommendation\nMembers with diabetes should receive a dilated retinal eye examination at least once\nevery 12 months to screen for diabetic retinopathy.\n\n2. Applicable Code\nThis guideline applies to retinal imaging billed under CPT 92250.\n\n3. Care Gap\nA member with diabetes who has not had a retinal eye examination within the\nrecommended interval is considered to have an open care gap.\n",
+      "v2_text": "CLINICAL PRACTICE GUIDELINE\nTitle: Diabetic Retinal Eye Examination\nPolicy ID: CP-GL-031    Version: 2.0    Effective: 2023-01-01\n\n1. Recommendation\nMembers with diabetes should receive a dilated retinal eye examination at least once\nevery 24 months to screen for diabetic retinopathy.\n\n2. Applicable Code\nThis guideline applies to retinal imaging billed under CPT 92250.\n\n3. Care Gap\nA member with diabetes who has not had a retinal eye examination within the\nrecommended interval is considered to have an open care gap.\n\nNote: The recommended interval was extended from 12 to 24 months for stable members.\n",
+      "category": "Clinical guideline"
+    },
+    {
+      "id": "contract",
+      "content_type": "payer_provider_contract",
+      "has_scan": false,
+      "title": "Provider Reimbursement Terms (Contract)",
+      "description": "Minimum reimbursement and a 90-day filing limit. Updated version shortens filing to 60 days.",
+      "v1_text": "PAYER-PROVIDER CONTRACT (EXCERPT)\nTitle: Summit Health Plan - Provider Reimbursement Schedule\nContract ID: SHP-CTR-114    Version: 1.0    Effective: 2021-01-01\n\n1. Reimbursement\nFor screening colonoscopy (CPT 45378), the Plan shall reimburse the Provider at no\nless than $850.00 per procedure.\n\n2. Timely Filing\nClaims must be submitted within 90 days of the date of service to be eligible for\npayment.\n\n3. Compliance\nClaims paid below the contracted rate, or submitted after the timely filing limit,\nrepresent a contract discrepancy.\n",
+      "v2_text": "PAYER-PROVIDER CONTRACT (EXCERPT)\nTitle: Summit Health Plan - Provider Reimbursement Schedule\nContract ID: SHP-CTR-114    Version: 2.0    Effective: 2024-01-01\n\n1. Reimbursement\nFor screening colonoscopy (CPT 45378), the Plan shall reimburse the Provider at no\nless than $850.00 per procedure.\n\n2. Timely Filing\nClaims must be submitted within 60 days of the date of service to be eligible for\npayment.\n\n3. Compliance\nClaims paid below the contracted rate, or submitted after the timely filing limit,\nrepresent a contract discrepancy.\n\nNote: The timely filing limit was shortened from 90 to 60 days.\n",
+      "category": "Payer\u2013provider contract"
+    }
+  ]
+}

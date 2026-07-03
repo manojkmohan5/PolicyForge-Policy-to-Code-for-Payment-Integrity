@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Controlled high-contrast light theme (purple/magenta brand),
+   WCAG 2.1 AA compliant regardless of OS dark-mode preference. */
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a; /* slate-900 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-sora);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Brand gradient text (contrast-safe endpoints; used only on large headings). */
+.text-gradient {
+  display: inline-block;
+  background-image: linear-gradient(90deg, #6d28d9 0%, #be185d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Always-visible focus indicator (WCAG 2.4.7). */
+:focus-visible {
+  outline: 3px solid #6d28d9; /* violet-700 */
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Accessible skip link: hidden until focused. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #6d28d9;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+}
+.skip-link:focus {
+  left: 0;
+}
+
+/* Respect users who prefer reduced motion: neutralize animations + smooth scroll. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

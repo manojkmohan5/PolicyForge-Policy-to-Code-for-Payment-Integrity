@@ -1,0 +1,47 @@
+[
+  {
+    "claim_id": "CLM-001",
+    "cpt": "45378",
+    "member_age": 47,
+    "risk_status": "average",
+    "date_of_service": "2026-06-01",
+    "last_screening_date": "2014-01-01",
+    "note": "47yo avg-risk, ~12 yrs since last. Flips DENY->PAY when start age drops 50->45."
+  },
+  {
+    "claim_id": "CLM-002",
+    "cpt": "45378",
+    "member_age": 52,
+    "risk_status": "average",
+    "date_of_service": "2026-06-01",
+    "last_screening_date": "2014-01-01",
+    "note": "52yo avg-risk, ~12 yrs since last. Covered under both versions."
+  },
+  {
+    "claim_id": "CLM-003",
+    "cpt": "45378",
+    "member_age": 47,
+    "risk_status": "average",
+    "date_of_service": "2026-06-01",
+    "last_screening_date": "2024-01-01",
+    "note": "47yo avg-risk, only ~2 yrs since last. Denied under both (interval not met)."
+  },
+  {
+    "claim_id": "CLM-004",
+    "cpt": "45378",
+    "member_age": 42,
+    "risk_status": "average",
+    "date_of_service": "2026-06-01",
+    "last_screening_date": null,
+    "note": "42yo avg-risk, no prior. Denied under both (under start age)."
+  },
+  {
+    "claim_id": "CLM-005",
+    "cpt": "45378",
+    "member_age": 55,
+    "risk_status": "high",
+    "date_of_service": "2026-06-01",
+    "last_screening_date": "2024-06-01",
+    "note": "55yo high-risk, 24 mos since last. Covered under both (high-risk interval)."
+  }
+]

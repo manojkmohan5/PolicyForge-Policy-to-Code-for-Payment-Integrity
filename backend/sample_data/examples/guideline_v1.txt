@@ -1,0 +1,14 @@
+CLINICAL PRACTICE GUIDELINE
+Title: Diabetic Retinal Eye Examination
+Policy ID: CP-GL-031    Version: 1.0    Effective: 2019-01-01
+
+1. Recommendation
+Members with diabetes should receive a dilated retinal eye examination at least once
+every 12 months to screen for diabetic retinopathy.
+
+2. Applicable Code
+This guideline applies to retinal imaging billed under CPT 92250.
+
+3. Care Gap
+A member with diabetes who has not had a retinal eye examination within the
+recommended interval is considered to have an open care gap.

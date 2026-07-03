@@ -1,0 +1,17 @@
+MEDICAL COVERAGE POLICY
+Title: Screening Mammography for Breast Cancer
+Policy ID: CP-RAD-031    Version: 1.0    Effective: 2018-01-01
+
+1. Description
+Screening mammography is a preventive imaging service to detect breast cancer in
+asymptomatic eligible members.
+
+2. Covered Procedure Codes
+This policy applies to screening mammography billed under CPT 77067.
+
+3. Coverage Criteria
+A screening mammogram is covered for eligible members who are 40 years of age and
+older, once every 24 months.
+
+4. Limitations
+A screening mammogram is not covered more often than the interval described above.

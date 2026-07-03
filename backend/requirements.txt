@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+openai>=1.30
+anthropic>=0.40
+pydantic>=2
+python-dotenv
+python-multipart
+PyMuPDF
+pillow
+pytest
+# Optional: classic OCR engine (computer vision, no LLM). If absent, the app
+# falls back to multimodal-model OCR. Pulls onnxruntime + opencv (~100 MB).
+rapidocr-onnxruntime

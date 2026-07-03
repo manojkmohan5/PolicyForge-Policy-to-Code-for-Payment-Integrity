@@ -1,0 +1,16 @@
+MEDICAL CODING POLICY
+Title: Units of Service Limits (Medically Unlikely Edits)
+Policy ID: CP-CODE-007    Version: 2.0    Effective: 2023-01-01
+
+1. Purpose
+This policy defines the maximum units of service allowed per member per day for
+selected procedure codes.
+
+2. Unit Limits
+2.1 CPT 20610 (arthrocentesis, major joint) is limited to 2 units per member per day.
+2.2 CPT 99213 (established patient office visit) is limited to 2 units per member per day.
+
+3. Adjudication
+Claims billed with units exceeding the limit for the code are denied for the units in excess.
+
+Note: The per-day unit limit for CPT 99213 was increased from 1 to 2.

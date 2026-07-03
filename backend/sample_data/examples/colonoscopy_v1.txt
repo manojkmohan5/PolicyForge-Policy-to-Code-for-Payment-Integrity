@@ -1,0 +1,23 @@
+MEDICAL COVERAGE POLICY
+Title: Screening Colonoscopy for Colorectal Cancer
+Policy ID: CP-GI-014    Version: 1.0    Effective: 2018-01-01
+
+1. Description
+Colorectal cancer screening via colonoscopy is a preventive service intended to
+detect colorectal cancer and precancerous polyps in asymptomatic members.
+
+2. Covered Procedure Codes
+This policy applies to screening colonoscopy billed under CPT 45378 and HCPCS G0121.
+
+3. Coverage Criteria
+3.1 Average-risk members
+A screening colonoscopy is covered for average-risk members who are 50 years of age
+and older, once every 120 months (10 years).
+
+3.2 High-risk members
+For members at high risk of colorectal cancer, a screening colonoscopy is covered
+once every 24 months.
+
+4. Limitations
+A screening colonoscopy is not covered if a screening colonoscopy was already
+performed within the applicable interval described above.
